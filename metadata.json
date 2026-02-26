@@ -1,0 +1,7 @@
+{
+  "name": "Replica Studio - Interface Replicator Assistant",
+  "description": "A professional tool designed to help developers understand what's needed to reproduce web pages, featuring an AI-powered replicator that analyzes screenshots and code snippets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
